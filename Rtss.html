@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Tanvi ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:#fdf3e7;
+    background-image: repeating-linear-gradient(
+        0deg,
+        #fdf3e7,
+        #fdf3e7 28px,
+        #f7e7ce 29px
+    );
+    scroll-behavior:smooth;
+    overflow-x:hidden;
+}
+
+section{
+    padding:80px 20px;
+    text-align:center;
+}
+
+h1,h2{
+    font-family:'Playfair Display',serif;
+    color:#c9184a;
+}
+
+p{
+    max-width:700px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.6;
+}
+
+.cartoon{
+    margin:30px auto;
+    width:150px;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.timeline{
+    max-width:600px;
+    margin:40px auto;
+}
+
+.timeline div{
+    background:white;
+    margin:20px 0;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+button{
+    padding:15px 35px;
+    font-size:18px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+    font-family:'Poppins',sans-serif;
+    font-weight:600;
+}
+
+.yes{
+    background:#ff4d6d;
+    color:white;
+    margin:10px;
+}
+
+.yes:hover{
+    background:#ff1744;
+    transform:scale(1.05);
+}
+
+.no{
+    background:#e9ecef;
+    color:#495057;
+    margin:10px;
+    position:relative;
+}
+
+.no:hover{
+    background:#dee2e6;
+}
+
+.surprise{
+    display:none;
+    background:#fff0f3;
+    padding:80px 20px;
+    animation: fadeIn 1.5s;
+}
+
+a{
+    color:#c9184a;
+    font-weight:600;
+    text-decoration:none;
+    border-bottom:2px solid transparent;
+}
+
+a:hover{
+    border-bottom:2px solid #c9184a;
+}
+
+@keyframes fadeIn {
+    from { opacity:0; }
+    to { opacity:1; }
+}
+
+@media (max-width:600px){
+    p{font-size:16px;}
+    .cartoon{width:120px;}
+}
+
+</style>
+</head>
+<body>
+
+<section>
+<h1>Hey Tanvi ❤️</h1>
+
+<div class="cartoon">
+<!-- Cat Couple -->
+<svg viewBox="0 0 200 200">
+<circle cx="70" cy="100" r="40" fill="#ffb3c6"/>
+<circle cx="130" cy="100" r="40" fill="#ffc2d1"/>
+<polygon points="50,70 70,50 90,70" fill="#ffb3c6"/>
+<polygon points="110,70 130,50 150,70" fill="#ffc2d1"/>
+<circle cx="60" cy="95" r="5" fill="#333"/><circle cx="80" cy="95" r="5" fill="#333"/>
+<circle cx="120" cy="95" r="5" fill="#333"/><circle cx="140" cy="95" r="5" fill="#333"/>
+<text x="85" y="160" font-size="30">❤️</text>
+</svg>
+</div>
+
+<p>
+I know this might feel a little unexpected…  
+Aur shayad thoda filmy bhi 😅  
+But kabhi kabhi life me thoda sa effort dikhana banta hai, right? ✨
+</p>
+</section>
+
+<section>
+<h2>Honestly…</h2>
+
+<div class="cartoon">
+<!-- Dog Couple -->
+<svg viewBox="0 0 200 200">
+<circle cx="70" cy="100" r="40" fill="#d4a373"/>
+<circle cx="130" cy="100" r="40" fill="#e6ccb2"/>
+<circle cx="50" cy="80" r="15" fill="#d4a373"/>
+<circle cx="150" cy="80" r="15" fill="#e6ccb2"/>
+<circle cx="60" cy="95" r="4" fill="#333"/><circle cx="80" cy="95" r="4" fill="#333"/>
+<circle cx="120" cy="95" r="4" fill="#333"/><circle cx="140" cy="95" r="4" fill="#333"/>
+<text x="85" y="160" font-size="30">💕</text>
+</svg>
+</div>
+
+<p>
+Humne kabhi properly baat nahi ki.  
+But kabhi kabhi bas ek simple sa thought aata hai —  
+"I'd really like to know this person."
+</p>
+</section>
+
+<section>
+<h2>Possibilities ✨</h2>
+
+<div class="timeline">
+<div>💬 Ek proper first conversation</div>
+<div>☕ Maybe coffee someday</div>
+<div>😂 Random bakchodi jokes</div>
+<div>✨ Aur maybe something unexpectedly beautiful</div>
+</div>
+
+<div class="cartoon">
+<!-- Teddy Bear -->
+<svg viewBox="0 0 200 200">
+<circle cx="100" cy="100" r="50" fill="#c08457"/>
+<circle cx="70" cy="70" r="20" fill="#c08457"/>
+<circle cx="130" cy="70" r="20" fill="#c08457"/>
+<circle cx="85" cy="95" r="5" fill="#333"/><circle cx="115" cy="95" r="5" fill="#333"/>
+<text x="80" y="120" font-size="30">❤️</text>
+</svg>
+</div>
+
+</section>
+
+<section>
+<h2>Can we start with something simple? 😊</h2>
+
+<div style="margin-top:40px;">
+<button class="yes" onclick="acceptLove()">Let's Talk 😊</button>
+<button class="no" onmouseover="moveButton(this)" id="noBtn">Maybe Later 💔</button>
+</div>
+</section>
+
+<section class="surprise" id="surprise">
+<h1>Okay… this just made my day 😌✨</h1>
+
+<p>
+Bas real conversation.  
+Aur dekhte hain kahani kaha tak jaati hai.
+</p>
+
+<p>
+You can text me here 😊<br><br>
+<a href="https://www.instagram.com/ritesh._.pnchl?igsh=MW40OTRsbjBxN2gzeg==" target="_blank">
+Instagram: @ritesh._.pnchl
+</a>
+</p>
+</section>
+
+<script>
+
+function moveButton(btn){
+    // Get viewport dimensions
+    const viewportWidth = window.innerWidth;
+    const viewportHeight = window.innerHeight;
+    
+    // Get button dimensions
+    const btnWidth = btn.offsetWidth;
+    const btnHeight = btn.offsetHeight;
+    
+    // Calculate safe random position (keeping button fully on screen)
+    const maxX = viewportWidth - btnWidth - 20; // 20px buffer
+    const maxY = viewportHeight - btnHeight - 20;
+    
+    const randomX = Math.random() * maxX;
+    const randomY = Math.random() * maxY;
+    
+    btn.style.position = "absolute";
+    btn.style.left = randomX + "px";
+    btn.style.top = randomY + "px";
+    btn.style.zIndex = "1000";
+}
+
+function acceptLove(){
+    document.getElementById("surprise").style.display = "block";
+    window.scrollTo({
+        top: document.body.scrollHeight,
+        behavior: 'smooth'
+    });
+}
+
+</script>
+
+</body>
+</html>
